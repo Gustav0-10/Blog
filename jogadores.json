@@ -1,0 +1,218 @@
+[
+  {
+    "id": 1,
+    "nome": "Lionel Messi",
+    "pais": "Argentina",
+    "imagem": "imagens/messi.jpg",
+    "gols": 850,
+    "assistencias": 380,
+    "jogos": 1100,
+    "cartoesAmarelos": 105,
+    "cartoesVermelhos": 4,
+    "clubes": [
+      "Barcelona",
+      "PSG",
+      "Inter Miami"
+    ],
+    "premios": [
+      "8 Bolas de Ouro",
+      "Copa do Mundo 2022",
+      "The Best FIFA",
+      "Chuteira de Ouro"
+    ]
+  },
+  {
+    "id": 2,
+    "nome": "Cristiano Ronaldo",
+    "pais": "Portugal",
+    "imagem": "imagens/cristiano.jpg",
+    "gols": 950,
+    "assistencias": 250,
+    "jogos": 1250,
+    "cartoesAmarelos": 150,
+    "cartoesVermelhos": 11,
+    "clubes": [
+      "Sporting",
+      "Manchester United",
+      "Real Madrid",
+      "Juventus",
+      "Al Nassr"
+    ],
+    "premios": [
+      "5 Bolas de Ouro",
+      "5 Champions League",
+      "The Best FIFA"
+    ]
+  },
+  {
+    "id": 3,
+    "nome": "Pelé",
+    "pais": "Brasil",
+    "imagem": "imagens/pele.jpg",
+    "gols": 1281,
+    "assistencias": 350,
+    "jogos": 1363,
+    "cartoesAmarelos": 0,
+    "cartoesVermelhos": 0,
+    "clubes": [
+      "Santos",
+      "New York Cosmos"
+    ],
+    "premios": [
+      "3 Copas do Mundo",
+      "Jogador do Século"
+    ]
+  },
+  {
+    "id": 4,
+    "nome": "Diego Maradona",
+    "pais": "Argentina",
+    "imagem": "imagens/maradona.jpg",
+    "gols": 345,
+    "assistencias": 180,
+    "jogos": 680,
+    "cartoesAmarelos": 80,
+    "cartoesVermelhos": 4,
+    "clubes": [
+      "Argentinos Juniors",
+      "Boca Juniors",
+      "Barcelona",
+      "Napoli"
+    ],
+    "premios": [
+      "Copa do Mundo 1986",
+      "Bola de Ouro Honorária"
+    ]
+  },
+  {
+    "id": 5,
+    "nome": "Ronaldo Nazário",
+    "pais": "Brasil",
+    "imagem": "imagens/ronaldo.jpg",
+    "gols": 414,
+    "assistencias": 120,
+    "jogos": 616,
+    "cartoesAmarelos": 40,
+    "cartoesVermelhos": 1,
+    "clubes": [
+      "Cruzeiro",
+      "PSV",
+      "Barcelona",
+      "Inter",
+      "Real Madrid",
+      "Corinthians"
+    ],
+    "premios": [
+      "2 Bolas de Ouro",
+      "2 Copas do Mundo",
+      "3 FIFA World Player"
+    ]
+  },
+  {
+    "id": 6,
+    "nome": "Ronaldinho Gaúcho",
+    "pais": "Brasil",
+    "imagem": "imagens/ronaldinho.jpg",
+    "gols": 313,
+    "assistencias": 190,
+    "jogos": 800,
+    "cartoesAmarelos": 75,
+    "cartoesVermelhos": 4,
+    "clubes": [
+      "Grêmio",
+      "PSG",
+      "Barcelona",
+      "Milan",
+      "Atlético Mineiro"
+    ],
+    "premios": [
+      "Bola de Ouro 2005",
+      "Champions League",
+      "Copa do Mundo 2002"
+    ]
+  },
+  {
+    "id": 7,
+    "nome": "Neymar Jr",
+    "pais": "Brasil",
+    "imagem": "imagens/neymar.jpg",
+    "gols": 450,
+    "assistencias": 280,
+    "jogos": 750,
+    "cartoesAmarelos": 120,
+    "cartoesVermelhos": 7,
+    "clubes": [
+      "Santos",
+      "Barcelona",
+      "PSG",
+      "Al Hilal"
+    ],
+    "premios": [
+      "Champions League",
+      "Libertadores",
+      "Prêmio Puskás"
+    ]
+  },
+  {
+    "id": 8,
+    "nome": "Zinedine Zidane",
+    "pais": "França",
+    "imagem": "imagens/zidane.jpg",
+    "gols": 156,
+    "assistencias": 180,
+    "jogos": 789,
+    "cartoesAmarelos": 60,
+    "cartoesVermelhos": 14,
+    "clubes": [
+      "Cannes",
+      "Bordeaux",
+      "Juventus",
+      "Real Madrid"
+    ],
+    "premios": [
+      "Bola de Ouro 1998",
+      "Copa do Mundo 1998",
+      "Champions League"
+    ]
+  },
+  {
+    "id": 9,
+    "nome": "Franz Beckenbauer",
+    "pais": "Alemanha",
+    "imagem": "imagens/beckenbauer.jpg",
+    "gols": 109,
+    "assistencias": 130,
+    "jogos": 857,
+    "cartoesAmarelos": 20,
+    "cartoesVermelhos": 1,
+    "clubes": [
+      "Bayern de Munique",
+      "New York Cosmos",
+      "Hamburgo"
+    ],
+    "premios": [
+      "2 Bolas de Ouro",
+      "Copa do Mundo 1974"
+    ]
+  },
+  {
+    "id": 10,
+    "nome": "Johan Cruyff",
+    "pais": "Holanda",
+    "imagem": "imagens/cruyff.jpg",
+    "gols": 433,
+    "assistencias": 210,
+    "jogos": 752,
+    "cartoesAmarelos": 15,
+    "cartoesVermelhos": 2,
+    "clubes": [
+      "Ajax",
+      "Barcelona",
+      "Los Angeles Aztecs"
+    ],
+    "premios": [
+      "3 Bolas de Ouro",
+      "Maior jogador holandês da história"
+    ]
+  }
+]
